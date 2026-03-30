@@ -4,7 +4,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    return "Bonjour, mon application Flask Docker CI/CD fonctionne !"
+    return "Version 2 : deploiement automatique reussi !"
 
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5000)
